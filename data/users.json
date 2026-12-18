@@ -1,1 +1,12 @@
-{ "users": [] }
+{
+  "users": [
+    {
+      "id": "234968a4-a773-40ed-ad3f-054a2debdf3d",
+      "name": "HEH 4023 - Abhi",
+      "phone": "6360152057",
+      "passwordHash": "$2b$10$xxr90JumqSqO6TLtVXAlwOQLjQy0ZpgJhiUiBqGIutmA7HnuOM9aW",
+      "createdAt": "2026-12-18T11:08:04.244Z",
+      "onboardingComplete": false
+    }
+  ]
+}
